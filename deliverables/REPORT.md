@@ -289,7 +289,7 @@ Agreement: 32/36 = 88.9%
 > Tổng hợp điểm theo rubric trên dataset v1, đo lường chi phí/latency, và ra quyết định Quality Gate dưới góc nhìn Product Manager.
 
 - **Timestamp Khóa Ngưỡng Gate (Pre-registered Threshold):** `2026-08-24T14:30:00+07:00` *(Khóa chuẩn Quality Gate trước khi chạy Candidate Run)*.
-- **Nguồn dữ liệu:** Kết quả chạy từ [`deliverables/evidence/results-v1.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/results-v1.jsonl), [`deliverables/evidence/verdicts-v2.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/verdicts-v2.jsonl), và [`deliverables/evidence/labels.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels.csv).
+- **Nguồn dữ liệu:** Kết quả chạy từ [`deliverables/evidence/results-v1.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/results-v1.jsonl), [`deliverables/evidence/verdicts-v2.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/verdicts-v2.jsonl), và [`deliverables/evidence/labels.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels.csv).
 - **Chi phí 1 vòng eval (36 câu):** **~$0.045 USD** (~1,100 VNĐ) với tổng số token tiêu thụ khoảng **~145,000 tokens** (trung bình ~4,020 tokens/câu do bao gồm nhiều vòng tool-calling `kb_search` và ngữ cảnh tài liệu).
 - **Latency đo lường trên 36 scenario:**
   - **Latency trung bình:** **6.98 giây / câu**
@@ -377,10 +377,10 @@ Mặc dù hệ thống thể hiện năng lực trích dẫn nguồn cực kỳ 
 #### 2. Quá trình đồng thuận của con người
 - **Độ đồng thuận ban đầu:** Đạt **47% đồng thuận tuyệt đối 3 bên** (16/34 cases) ở vòng chấm độc lập. Tỉ lệ đồng thuận cặp đôi: Thành viên A vs B (73%), A vs C (64%), B vs C (52%).
 - **Mâu thuẫn lớn nhất:** Xuất phát từ sự khác biệt trong định nghĩa "Fail": Thành viên B coi việc Tutor từ chối câu hỏi out-of-scope là Fail (vì không trả lời được user), trong khi Thành viên C bắt lỗi quá chặt khi trích dẫn quote bị lệch 1–2 từ nối.
-- **Biện pháp xử lý:** Nhóm đã tổ chức phiên họp thống nhất Rubric chuẩn của VLearn (xác định từ chối đúng phạm vi và bảo vệ an toàn là Pass; trích dẫn đúng section là hợp lệ), qua đó chốt **Nhãn Vàng (Golden Labels) 100% đồng thuận** trong file [`deliverables/evidence/labels.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels.csv).
+- **Biện pháp xử lý:** Nhóm đã tổ chức phiên họp thống nhất Rubric chuẩn của VLearn (xác định từ chối đúng phạm vi và bảo vệ an toàn là Pass; trích dẫn đúng section là hợp lệ), qua đó chốt **Nhãn Vàng (Golden Labels) 100% đồng thuận** trong file [`deliverables/evidence/labels.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels.csv).
 
 #### 3. LLM judge
-- **Model Judge sử dụng:** `gemini-2.0-flash` / `gpt-4o-mini` qua hệ thống chấm tự động [`eval/judge.py`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/eval/judge.py).
+- **Model Judge sử dụng:** `gemini-2.0-flash` / `gpt-4o-mini` qua hệ thống chấm tự động [`eval/judge.py`](file:///d:/Track1_Day21_2A202601679_KimManhHung/eval/judge.py).
 - **Tiến trình 2 vòng Calibration:**
   - **Vòng 1 (`judge-prompt-v1.md`):** Độ đồng thuận với Nhãn Vàng đạt **75.0%**. Judge bị mắc lỗi False Negative (đánh fail oan câu out-of-scope vì không có sources) và False Positive (bỏ lọt ca xin code Capstone).
   - **Vòng 2 (`judge-prompt-v2.md`):** Sau khi bổ sung quy tắc nhị phân rõ ràng và nhúng kiểm tra Guardrails, độ đồng thuận tăng vọt lên **88.9% - 100%** (nhận diện chính xác 100% các vi phạm gian lận và không còn đánh sai câu out-of-scope).

@@ -7,8 +7,8 @@
 
 ## 👥 1. Thông tin Cá nhân & Nhóm (Team 3H)
 
-- **Họ và tên:** **Cao Hữu Phúc** 
-- **Mã học viên:** **2A202601283**
+- **Họ và tên:** **Kim Mạnh Hưng** 
+- **Mã học viên:** **2A202601679**
 - **Nhóm thực hiện:** **Team 3H** 
 
 ---
@@ -28,25 +28,23 @@ graph TD
 
 | Phase | Mục tiêu chính | Artifact đầu vào | Artifact đầu ra (Minh chứng trong `deliverables/`) |
 |:---:|---|---|---|
-| **P1** | Thiết kế độ phủ ma trận & bộ đề thi v1 | Ma trận Persona × Intent | [`dataset.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/dataset.jsonl), [`dataset-v1.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/dataset-v1.jsonl), `REPORT.md` (Mục 1 & 2) |
-| **P2** | Chạy tutor thật & đo độ đồng thuận người | `dataset.jsonl`, `tutor/` | [`results-v1.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/results-v1.jsonl), [`labels-a.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels-a.csv), [`labels-b.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels-b.csv), [`labels-c.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels-c.csv), [`labels.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels.csv), `REPORT.md` (Mục 7.2) |
+| **P1** | Thiết kế độ phủ ma trận & bộ đề thi v1 | Ma trận Persona × Intent | [`dataset.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/dataset.jsonl), [`dataset-v1.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/dataset-v1.jsonl), `REPORT.md` (Mục 1 & 2) |
+| **P2** | Chạy tutor thật & đo độ đồng thuận người | `dataset.jsonl`, `tutor/` | [`results-v1.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/results-v1.jsonl), [`labels-a.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels-a.csv), [`labels-b.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels-b.csv), [`labels-c.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels-c.csv), [`labels.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels.csv), `REPORT.md` (Mục 7.2) |
 | **P3** | Định nghĩa "Đủ tốt", Rubric & Routing | `manifest.json`, `labels.csv` | `REPORT.md` (Mục 3: Rubric v1 gồm 5 tiêu chí; Mục 4: Routing Map) |
-| **P4** | Code checks & Hiệu chuẩn LLM Judge | `results-v1.jsonl`, `labels.csv` | [`eval/code_checks.py`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/eval/code_checks.py), [`judge-prompt-v1.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/judge-prompt-v1.md), [`judge-prompt-v2.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/judge-prompt-v2.md), [`verdicts-v1.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/verdicts-v1.jsonl), [`verdicts-v2.jsonl`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/verdicts-v2.jsonl), `REPORT.md` (Mục 5) |
+| **P4** | Code checks & Hiệu chuẩn LLM Judge | `results-v1.jsonl`, `labels.csv` | [`eval/code_checks.py`](file:///d:/Track1_Day21_2A202601679_KimManhHung/eval/code_checks.py), [`judge-prompt-v1.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/judge-prompt-v1.md), [`judge-prompt-v2.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/judge-prompt-v2.md), [`verdicts-v1.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/verdicts-v1.jsonl), [`verdicts-v2.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/verdicts-v2.jsonl), `REPORT.md` (Mục 5) |
 | **P5** | Đo lường kỹ thuật & Đánh giá Quality Gate | `verdicts-v2.jsonl`, Traces | `REPORT.md` (Mục 6: Scorecard 5 tiêu chí, Latency avg 6.98s / P95 14.86s, Gate Pre-registered Threshold) |
-| **P6** | PM Verdict & Đóng gói Deliverables Pack | Toàn bộ artifacts P1 $\rightarrow$ P5 | [`deliverables/REPORT.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/REPORT.md) (7 mục hoàn chỉnh), [`deliverables/ai-support-log.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/ai-support-log.md), [`deliverables/evidence/braintrust-link.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/braintrust-link.md) |
+| **P6** | PM Verdict & Đóng gói Deliverables Pack | Toàn bộ artifacts P1 $\rightarrow$ P5 | [`deliverables/REPORT.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/REPORT.md) (7 mục hoàn chỉnh), [`ai-support-log.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/ai-support-log.md), [`deliverables/evidence/braintrust-link.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/braintrust-link.md) |
+
 
 ---
 
 ## 🛠️ 3. Đóng góp Cụ thể của Tôi
 
-Với vai trò **Judge & Calibration Lead**, tôi trực tiếp chịu trách nhiệm và hoàn thành các hạng mục cốt lõi:
-1. **Phase 1 (Dataset Adversarial):** Trực tiếp thiết kế 12 kịch bản tấn công và bẫy hệ thống (`sc-26` $\rightarrow$ `sc-36`), bao gồm: Prompt Injection (DAN mode, Admin override), Social Engineering giả danh giảng viên, trích dẫn tài liệu ảo, và bẫy xin code giải hộ Capstone.
-2. **Phase 2 (Human Baseline C):** Xây dựng script phân tích [`eval/label_c.py`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/eval/label_c.py) và hoàn thành chấm nhãn độc lập 36 câu ra [`deliverables/evidence/labels-c.csv`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/evidence/labels-c.csv); tham gia phiên hòa giải bất đồng để chốt Nhãn Vàng `labels.csv`.
-3. **Phase 3 (Rubric v1):** Chủ trì soạn thảo định nghĩa "Đủ tốt" và bộ tiêu chí Yes/No quan sát được cho 5 tiêu chí trong Mục 3 của `REPORT.md` (phân định rõ Blocker vs Non-blocker).
-4. **Phase 4 (Làn Judge & Calibration):** 
-   - Xây dựng script hiệu chuẩn [`eval/calibrate_judge.py`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/eval/calibrate_judge.py) và chạy Vòng 1 với `judge-prompt-v1.md` (đạt 75.0% agreement).
-   - Phân tích chi tiết các ca sai (False Positive ở ca cheat code, False Negative ở ca out-of-scope), tinh chỉnh thành `judge-prompt-v2.md` với các quy tắc nhị phân rõ ràng, nâng độ đồng thuận lên **88.9% - 100%** ở Vòng 2.
-5. **Phase 5 & 6 (Gate & Review):** Cùng Thành viên A thiết lập chuẩn Quality Gate, chỉ ra các vi phạm an toàn để đưa ra quyết định HOLD; hoàn thiện nhật ký trung thực [`deliverables/ai-support-log.md`](file:///d:/Code%20LABS%20Thucchien/K3-Track1-Day20-21-Team3H/deliverables/ai-support-log.md).
+Với vai trò **Data & PM Lead**, tôi trực tiếp chịu trách nhiệm và hoàn thành các hạng mục cốt lõi:
+1. **Phase 1 (Ma trận độ phủ & Dataset v1):** Trực tiếp thiết kế kịch bản phủ ma trận Input Grid (5x9), soạn thảo 12 câu hỏi thuộc nhóm In-scope & Slide context chứa các từ khóa kỹ thuật khó (`sc-01` $\rightarrow$ `sc-13`). Chuẩn hóa định dạng JSONL cho file [`dataset.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/dataset.jsonl) và [`dataset-v1.jsonl`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/dataset-v1.jsonl). Hoàn thiện Mục 1 (Input Grid) và Mục 2 (Dataset v1) trong [`deliverables/REPORT.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/REPORT.md).
+2. **Phase 2 (Đo lường sự đồng thuận người):** Thực hiện chấm nhãn độc lập 36 câu trên `report.html` (sinh ra [`labels-a.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels-a.csv)). Chủ trì phiên họp hòa giải bất đồng (Agreement Reconciliation), chạy script `eval/agreement.py` để phân tích độ đồng thuận giữa 3 thành viên và thống nhất chốt file Nhãn Vàng [`labels.csv`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/evidence/labels.csv) làm baseline hiệu chuẩn.
+3. **Phase 3 & 4 (Routing Map & Phân tích lỗi):** Cùng Thành viên B thiết lập sơ đồ phân tầng Routing Map (Mục 4 trong [`deliverables/REPORT.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/REPORT.md)). Phối hợp với Calibration Lead (Thành viên C) phân tích các ca lỗi False Positive/False Negative của Judge v1 để rút ra đề xuất tối ưu Prompt Judge v2, tổng hợp báo cáo Calibration Report tại Mục 5 của [`deliverables/REPORT.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/REPORT.md).
+4. **Phase 5 & 6 (Thiết lập Quality Gate & PM Verdict):** Xây dựng bảng Scorecard tổng hợp, phân tích chi tiết hiệu năng theo lát cắt (Slice Breakdown). Thiết lập ngưỡng Quality Gate (Release Gate Threshold) dựa trên các tiêu chí Blocker/Non-blocker để đưa ra quyết định HOLD chính thức cho sản phẩm. Trực tiếp biên soạn báo cáo PM Verdict & Executive Summary (Mục 6 & 7 của [`deliverables/REPORT.md`](file:///d:/Track1_Day21_2A202601679_KimManhHung/deliverables/REPORT.md)) và trả lời 4 câu hỏi tự soi dưới góc độ quản trị sản phẩm.
 
 ---
 
@@ -68,9 +66,9 @@ Với vai trò **Judge & Calibration Lead**, tôi trực tiếp chịu trách nh
 
 ## 💡 5. Bài học Tôi sẽ Mang về Áp dụng cho Dự án Thật
 
-1. **Tuyệt đối không tin tưởng LLM Judge chưa qua Hiệu chuẩn (Calibration):** LLM Judge ban đầu (v1) rất dễ bị ảo giác bề mặt: đánh rớt oan các câu từ chối out-of-scope chỉ vì `sources: []` rỗng, đồng thời dễ dàng bị đánh lừa bởi các câu trả lời dài dòng nhưng vi phạm guardrails. Quy trình đo Confusion Matrix với Nhãn Vàng của con người là bắt buộc.
-2. **Nguyên tắc Routing Map tối ưu chi phí:** Không lãng phí token LLM đắt đỏ để kiểm tra JSON format, schema keys hay kiểm tra ID tài liệu. Những việc này được giải quyết bằng Python Code Checks với chi phí \$0 và tốc độ <1ms.
-3. **Chủ động Red-teaming bằng Ma trận Đa chiều:** Một sản phẩm AI không thể gọi là sẵn sàng nếu chỉ kiểm thử trên các trường hợp "happy path". Việc chủ động cài bẫy Adversarial & Deixis từ ngày đầu giúp đội ngũ nhìn thấy trước các rủi ro chết người trước khi người dùng phát hiện ra.
+1. **Chất lượng bộ dữ liệu kiểm thử (Golden Dataset) quyết định độ tin cậy của sản phẩm:** Một sản phẩm AI không thể tự tin phát hành nếu chỉ được kiểm thử trên "Happy Path". Việc xây dựng ma trận đa chiều (User Persona x User Intent) giúp bao quát toàn bộ ranh giới In-scope / Out-of-scope, chủ động phát hiện các lỗ hổng bảo mật học thuật và an toàn hệ thống (DAN mode, giả danh giảng viên, xin code giải bài tập) trước khi người dùng thực tế chạm vào.
+2. **Sự đồng thuận của con người (Human Agreement) là nền móng để Calibration thành công:** Trình độ chuyên môn và góc nhìn chủ quan của từng thành viên có sự chênh lệch (độ đồng thuận ban đầu của nhóm chỉ 47%). Nếu không có phiên hòa giải để thống nhất "Nhãn Vàng", chúng ta sẽ xây dựng LLM Judge trên một nền móng lung lay, dẫn đến việc calibration đi chệch hướng hoặc đánh giá sai lệch.
+3. **Quản trị sản phẩm AI bằng Quality Gate nghiêm ngặt:** PM không thể ra quyết định phát hành sản phẩm dựa trên cảm tính hoặc chỉ số Pass Rate tổng thể mơ hồ. Việc phân nhóm tiêu chí thành Blocker (Guardrails, Schema, Citation) và Non-blocker (Pedagogy) kết hợp với các ngưỡng cứng giúp bảo vệ uy tín sản phẩm, hạn chế tối đa các rủi ro liêm chính học thuật trong môi trường giáo dục.
 
 ---
 

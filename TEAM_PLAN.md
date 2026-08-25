@@ -80,7 +80,7 @@ Tài liệu chi tiết về phân công công việc, checkpoint, phương pháp
 
 ### 📌 CHECKPOINT 6: PM Verdict & Final Evidence Pack
 * **Thành viên A:** Viết Mục 7 (Verdict + Report 5 phần) dưới góc nhìn Product Manager; trả lời 4 câu hỏi tự soi.
-* **Thành viên B & C:** Rà soát toàn bộ thư mục `deliverables/evidence/` đủ 11 file; điền `deliverables/ai-support-log.md`.
+* **Thành viên B & C:** Rà soát toàn bộ thư mục `deliverables/evidence/` đủ 11 file; điền `ai-support-log.md`.
 * **Cả 3 thành viên:** Cập nhật thông tin nhóm trong `README.md`, chạy test cuối cùng trước khi bàn giao.
 * **Kiểm thử:** `$env:PYTHONUTF8=1; python tests/test_eval_kit.py`
 * **Đầu ra:** Toàn bộ thư mục `deliverables/` hoàn tất, sẵn sàng bàn giao.
